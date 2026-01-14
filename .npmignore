@@ -1,0 +1,8 @@
+library/*/node_modules/
+library/*/.next/
+library/*/dist/
+library/*/build/
+library/*/.turbo/
+library/*/.cache/
+*.log
+.DS_Store
